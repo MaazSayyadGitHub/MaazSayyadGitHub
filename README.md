@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <div align="center">
   <h1>Hi 👋, I'm Maaz Sayyad</h1>
@@ -32,7 +31,7 @@
 ```text
  📱 Core Android   :: Kotlin, Java, Jetpack Compose, Android SDK, Coroutines, Flow
  🏗️ Architecture   :: MVVM, MVI, Clean Architecture, Modularization, Design Patterns
- 🛠️ Tech Frameworks:: Hilt, Koin, Room DB, Retrofit, Ktor, Navigation Compose, WorkManager
- 🌐 Multiplatform  :: Kotlin Multiplatform (KMP), Compose Multiplatform, Flutter
+ 🛠️ Tech Frameworks:: Hilt, Room DB, Retrofit, Ktor, Navigation Compose, WorkManager
+ 🌐 Multiplatform  :: Kotlin Multiplatform (KMP), Compose Multiplatform
  🧠 AI & ML        :: Gemini API, Google AI Edge, MediaPipe, TensorFlow Lite, Local Vector DBs
- ⚙️ DevOps & Tools :: Git, CI/CD (GitHub Actions), Bitrise, Firebase, AdMob, ProGuard/R8
+ ⚙️ DevOps & Tools :: Git, CI/CD (GitHub Actions), Firebase, AdMob, ProGuard/R8
